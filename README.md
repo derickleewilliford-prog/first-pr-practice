@@ -20,4 +20,4 @@ Contributions are welcome! This repo is meant for practicing the basics of Git a
 2. Make your change.
 3. Open a pull request describing what you did and why.
 
-Once you recieve feedback, address it and the PR can be merged.
+Once you receive feedback, address it and the PR can be merged.
